@@ -1,0 +1,10 @@
+user: iSecloud
+keys:
+  - filename: 2026-12-15_47655_rsa.pub
+    comment: iSecloud@47655
+    added_at: 2026-12-15T13:25:27Z
+    expires_at: 2027-06-13T13:25:27Z
+    revoked: false
+    environments:
+      - paas3-dev
+    remark: WeCom_SelfService_Apply
