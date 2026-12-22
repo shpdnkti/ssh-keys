@@ -16,3 +16,11 @@ keys:
     environments:
       - paas3-dev
     remark: WeCom_SelfService_Apply
+  - filename: 2026-12-22_20827_rsa.pub
+    comment: QuenKar@20827
+    added_at: 2026-12-22T07:53:45Z
+    expires_at: 2027-06-20T07:53:45Z
+    revoked: false
+    environments:
+      - paas3-dev
+    remark: WeCom_SelfService_Apply
