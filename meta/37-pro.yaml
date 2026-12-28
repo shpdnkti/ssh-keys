@@ -1,13 +1,5 @@
 user: 37-pro
 keys:
-  - filename: 2026-06-29_25034_rsa.pub
-    comment: 37-pro@25034
-    added_at: 2026-06-29T06:24:23Z
-    expires_at: 2026-12-28T18:24:23Z
-    revoked: false
-    environments:
-      - bk-pmc
-    remark: pmc 眭镇波
   - filename: 2026-09-03_63694_rsa.pub
     comment: 37-pro@63694
     added_at: 2026-09-03T02:57:42Z
