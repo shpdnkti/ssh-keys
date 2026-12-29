@@ -16,3 +16,11 @@ keys:
     environments:
       - paas3-dev
     remark: ''
+  - filename: 2026-12-29_35452_rsa.pub
+    comment: riley9527@35452
+    added_at: 2026-12-29T03:38:16Z
+    expires_at: 2027-06-27T03:38:16Z
+    revoked: false
+    environments:
+      - bk-pmc
+    remark: WeCom_SelfService_Apply
