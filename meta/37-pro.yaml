@@ -8,3 +8,11 @@ keys:
     environments:
       - paas3-dev
     remark: zhenbo
+  - filename: 2026-12-29_38321_rsa.pub
+    comment: 37-pro@38321
+    added_at: 2026-12-29T02:17:14Z
+    expires_at: 2027-06-27T02:17:14Z
+    revoked: false
+    environments:
+      - bk-pmc
+    remark: WeCom_SelfService_Apply
