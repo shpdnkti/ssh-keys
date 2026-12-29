@@ -1,0 +1,10 @@
+user: xiey42794-maker
+keys:
+  - filename: 2026-12-29_48205_rsa.pub
+    comment: xiey42794-maker@48205
+    added_at: 2026-12-29T08:40:17Z
+    expires_at: 2027-06-29T20:40:17Z
+    revoked: false
+    environments:
+      - paas3-dev
+    remark: WeCom_SelfService_Apply
